@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: password-strength-service
+
+server:
+  port: 8080
+  # Do not leak stack traces or internal messages to clients.
+  error:
+    include-message: never
+    include-stacktrace: never
+    include-binding-errors: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+password-policy:
+  min-length: 8
+  max-length: 128
+  common-passwords-resource: classpath:common-passwords.txt
+  dictionary-words-resource: classpath:dictionary-words.txt
