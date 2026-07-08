@@ -1,0 +1,12 @@
+target/
+.git/
+.gitignore
+.gitattributes
+.idea/
+*.iml
+.vscode/
+README.md
+.mvn/
+mvnw
+mvnw.cmd
+.claude/
