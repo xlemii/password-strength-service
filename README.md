@@ -1,5 +1,7 @@
 # Password Strength Service
 
+[![CI](https://github.com/xlemii/password-strength-service/actions/workflows/ci.yml/badge.svg)](https://github.com/xlemii/password-strength-service/actions/workflows/ci.yml)
+
 A production-ready microservice that assesses password strength. It exposes a single
 HTTP endpoint that accepts a username, email and password, and returns a structured
 assessment: a 0–100 score, a strength category, detected issues and actionable
@@ -149,7 +151,8 @@ Both are plain classpath resources and can be swapped per environment via
 
 ## Getting started
 
-Requirements: **JDK 21**. Maven is provided by the wrapper.
+Requirements: **JDK 21**. Maven is provided by the wrapper
+(use `mvnw.cmd` instead of `./mvnw` on Windows).
 
 ```bash
 # run tests
